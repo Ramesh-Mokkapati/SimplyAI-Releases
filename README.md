@@ -9,7 +9,7 @@ Gemini, GitHub Copilot and others) when you want them.
 
 **[Download Simply AI for Windows (64-bit)](https://github.com/Ramesh-Mokkapati/SimplyAI-Releases/releases/latest/download/SimplyAI-win64.msi)**
 
-Latest version: **0.1.4**. No account is needed to download.
+Latest version: **0.2.0**. No account is needed to download.
 [All versions and release notes](https://github.com/Ramesh-Mokkapati/SimplyAI-Releases/releases).
 
 **Needs:** Windows 10 or 11, 64-bit. A graphics card (NVIDIA, AMD or Intel) makes the models much faster, but it
